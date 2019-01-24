@@ -117,7 +117,7 @@ For what -ficus (again from facio, forming adjectives) is concerned, on the othe
 
 However, on 92 adjectives ending in -ficus contained in the lexical basis, 65 do not have a -fico verb counterpart to be connected to through conversion, hence they are considered the result of compounding. This has ultimately created an inconsistency in the resource, that needs to be either rectified or justified theoretically.
 
-### Prefixation or conversion? Or ‘the chicken or the egg’ dilemma
+### Prefixation or conversion?
 
 Occasionally, we had to decide whether to prioritise one derivation process over another. In certain cases, it is difficult to ascertain whether prefixation happened before or after conversion - or suffixation - diachronically. Let us consider, for example, the choice between the following two options: 1. sono ‘to make a noise’ >resono ‘to produce a prolonged sound’ >resonus ‘reverberating/echoing’, or 2. sono>sonus ‘sounding’ >resonus. In this case the derivation trail 1, is preferred over 2, as it absolves all three of the deciding factors outlined above. Generally speaking, conversion and prefixation could have happened at any point of the derivation process, but when trying to establish whether the prefixation process happened before or after certain conversive processes, we tend to give precedence to verbal prefixation, as it appears more productive (Fruyt 2002, Oniga 1992).[2]Georges and Georges avails this hypothesis by stating that resonus comes from resono, and semantically the meaning of ‘reverberating/echoing’ seems to be more likely an inheritance from the verb meaning ‘to produce a prolonged sound’, rather than merely from the adjective ‘sounding’. In a similar way, supported by all or a combination of the three factors above, the derivation properus ‘quick’ >propero ‘to hurry’>depropero ‘to hasten’ >deproperus ‘hastening’ is chosen over properus>deproperus. On the other hand, notice how, for semantic reasons, sonus>absonus ‘of unpleasant sound’ >absono ‘to have an unpleasant sound’, as the semantic emphasis for the verbal counterpart here seems to derive from the adjective.
 
@@ -169,7 +169,7 @@ Suffixation: where the affix is attached after the base.
 
 Compounding is the formation of a new lexeme from two or more lexemes.
 
-Prefixation
+### Prefixation
 
 In general, we consider prefixes those morphemes that are often equivalent to a preposition, which are attached to the beginning of a word, e.g. ad, ab, ex, prae etc. as indicated by Oxford Latin Dictionary.
 
@@ -212,7 +212,8 @@ subter-
 super-
 tra(ns)-
 tri-
-Suffixation
+
+### Suffixation
 
 A suffix is an affix that is placed after the stem of a word, to form another word.
 
@@ -272,7 +273,8 @@ udo/udin
 ul
 uncul
 ur
-Conversion
+
+### Conversion
 
 We have included change of inflection class, or gender, such as masculine to feminine, or 3rd declension to 1st declension, among N-to-N conversions.
 
@@ -293,7 +295,8 @@ A-To-N
 A-To-I
 I-To-A
 PR-To-N
-Compounding
+
+### Compounding
 
 Compound words collected in WFL are created through 59 WFRs.
 
