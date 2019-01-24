@@ -369,6 +369,7 @@ Results are visualised as tree graphs, whose nodes are lemmas and edges are WFRs
 
 Figure 1: partial word formation family for amo.
 
+
 Figure 2 presents a portion of the derivation graph for this rule.
 
 
