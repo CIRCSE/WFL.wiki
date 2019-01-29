@@ -1,6 +1,6 @@
 Please see below for a description of the table lemmas_wfr
 
-# lemmas_wfr
+## lemmas_wfr
 
 The table contains word formation-based relations between input and output lemmas.
 
